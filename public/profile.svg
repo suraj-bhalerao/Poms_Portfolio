@@ -1,0 +1,19 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A192F" />
+      <stop offset="100%" stop-color="#14315F" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#64FFDA" />
+      <stop offset="100%" stop-color="#5AD5C1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" rx="36" fill="url(#bg)" />
+  <circle cx="520" cy="280" r="180" fill="url(#accent)" fill-opacity="0.2" />
+  <circle cx="320" cy="240" r="140" fill="url(#accent)" fill-opacity="0.15" />
+  <rect x="120" y="420" width="560" height="360" rx="28" fill="#0F2142" stroke="rgba(255,255,255,0.15)" />
+  <text x="160" y="520" fill="#F5F7FF" font-size="40" font-family="Sora, sans-serif" font-weight="600">Suraj Bansal</text>
+  <text x="160" y="580" fill="#8892B0" font-size="22" font-family="Manrope, sans-serif">SAP Consultant | Store Operations Specialist</text>
+  <text x="160" y="650" fill="#64FFDA" font-size="18" font-family="Manrope, sans-serif">Business Operations • SAP MM/SD • Process Optimization</text>
+</svg>
